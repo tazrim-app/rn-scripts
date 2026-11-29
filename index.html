@@ -1,187 +1,249 @@
-<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>*{box-sizing:border-box}html,body{margin:0}</style></head><body><title>בעבותות אהבה – תסריטים לאישור</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@400;700&family=Assistant:wght@400;600;700&display=swap">
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>בעבותות אהבה – כיוונים לסרטון</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@400;700&family=Assistant:wght@400;600;700;800&family=Frank+Ruhl+Libre:wght@700&display=swap">
 <style>
-/* Layout: one reading column. A sticky tally bar on top, a usage notice, then one sheet per script version (call-sheet rows), each closed by its own decision strip. */
+*{box-sizing:border-box}html,body{margin:0}
 :root{
   --bg:#faf5f7; --surface:#ffffff; --ink:#3a1530; --muted:#7a5a6e; --line:#ecdbe4;
   --accent:#a8326e; --rose:#e98bb6; --rose-ink:#9a2e64; --violet:#6d3f8f; --violet-soft:#efe6f6;
-  --green-ink:#2f7a4e; --green-soft:#e4f4ea; --amber:#a86a12; --amber-soft:#fbf0d9; --coral:#c8452f; --coral-soft:#fde5df; --chip:#f4e9ef;
+  --green-ink:#2f7a4e; --green-soft:#e4f4ea; --amber:#a86a12; --amber-soft:#fbf0d9; --chip:#f4e9ef;
+  --brand:#bb2b82; --pink:#f7a8cf;
   --display:"Karantina","Assistant","Arial Hebrew",sans-serif;
   --body:"Assistant","Heebo","Arial Hebrew",Arial,sans-serif;
+  --serif:"Frank Ruhl Libre","Times New Roman",serif;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --bg:#1e1019; --surface:#2a1724; --ink:#f6e8f0; --muted:#c4a6b8; --line:#47293d;
   --accent:#f08cbd; --rose:#f08cbd; --rose-ink:#f6a5cb; --violet:#c9a3ea; --violet-soft:#3a2550;
-  --green-ink:#94d8ae; --green-soft:#1b3a28; --amber:#f0c36a; --amber-soft:#3f3316; --coral:#ff8a76; --coral-soft:#4a2620; --chip:#3a2232; color-scheme:dark } }
+  --green-ink:#94d8ae; --green-soft:#1b3a28; --amber:#f0c36a; --amber-soft:#3f3316; --chip:#3a2232; color-scheme:dark } }
 :root[data-theme="dark"]{
   --bg:#1e1019; --surface:#2a1724; --ink:#f6e8f0; --muted:#c4a6b8; --line:#47293d;
   --accent:#f08cbd; --rose:#f08cbd; --rose-ink:#f6a5cb; --violet:#c9a3ea; --violet-soft:#3a2550;
-  --green-ink:#94d8ae; --green-soft:#1b3a28; --amber:#f0c36a; --amber-soft:#3f3316; --coral:#ff8a76; --coral-soft:#4a2620; --chip:#3a2232; color-scheme:dark }
+  --green-ink:#94d8ae; --green-soft:#1b3a28; --amber:#f0c36a; --amber-soft:#3f3316; --chip:#3a2232; color-scheme:dark }
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
-.wrap{max-width:860px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px}
+.wrap{max-width:980px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px}
 h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,8vw,64px);line-height:.95;margin:0;color:var(--accent);text-wrap:balance}
-.sub{color:var(--muted);margin:6px 0 0;max-width:65ch}
+.sub{margin:8px 0 0;max-width:68ch;font-size:17px}
 .notice{border:1.5px solid var(--accent);border-radius:6px;padding:12px 16px;background:var(--surface)}
-.notice .lbl{color:var(--accent)}
-.notice p{margin:0;max-width:70ch}
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
-.tally{display:flex;gap:6px;flex-wrap:wrap;flex:1;min-width:0}
-.fbtn{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer}
-.fbtn[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
-.fbtn b{font-variant-numeric:tabular-nums}
-.sync{font-size:13px;color:var(--muted)}
-.sync.bad{color:var(--coral);font-weight:600}
-h2.sec{font-family:var(--display);font-weight:400;font-size:34px;line-height:1;margin:14px 0 0;color:var(--ink)}
-.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:14px;color:var(--muted)}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.head{display:flex;gap:14px;align-items:flex-start;padding:16px 18px 12px;cursor:pointer;background:none;border:0;width:100%;text-align:start;font:inherit;color:inherit}
-.num{font-family:var(--display);font-size:46px;line-height:.8;color:var(--rose-ink);min-width:1.1em}
-.ht{flex:1;min-width:0}
-.kind{font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--muted)}
-.title{font-family:var(--display);font-size:34px;line-height:1;margin:2px 0 0}
-.pill{font-size:13px;font-weight:700;border-radius:999px;padding:4px 11px;white-space:nowrap;align-self:center}
-.pill.pending{background:var(--chip);color:var(--muted)}
-.pill.approved{background:var(--green-soft);color:var(--green-ink)}
-.pill.fix{background:var(--amber-soft);color:var(--amber)}
-.pill.rejected{background:var(--coral-soft);color:var(--coral)}
-.body{padding:0 18px 16px;display:flex;flex-direction:column;gap:14px}
-.card.closed .body{display:none}
-.meta{display:flex;flex-wrap:wrap;gap:6px}
-.meta span{background:var(--chip);border-radius:4px;padding:3px 9px;font-size:14px}
-.meta b{color:var(--muted);font-weight:600}
-.p{margin:0;max-width:65ch}
+.notice p{margin:0;max-width:72ch;font-size:14px}
 .lbl{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.02em;margin:0 0 4px}
-.beats{border-top:1px solid var(--line)}
-.beat{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
-.time{font-family:var(--display);font-size:24px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums;direction:ltr;text-align:right}
-.bd{display:flex;flex-direction:column;gap:5px;min-width:0}
-.see{margin:0}
-.tag{align-self:flex-start;font-size:12px;font-weight:700;border-radius:4px;padding:1px 8px}
+.notice .lbl{color:var(--accent)}
+h2.sec{font-family:var(--display);font-weight:700;font-size:40px;line-height:1;margin:10px 0 0;color:var(--ink)}
+.q{background:var(--surface);border:2px solid var(--brand);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.q h2{margin:0;font-family:var(--display);font-size:38px;line-height:1;color:var(--brand)}
+.q p{margin:0;max-width:70ch}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.choice{font:inherit;text-align:start;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-height:44px}
+.choice b{font-size:18px}
+.choice span{font-size:14px;color:var(--muted)}
+.choice[aria-pressed="true"]{border-color:var(--brand);background:var(--chip)}
+.choice:focus-visible,.dbtn:focus-visible,textarea:focus-visible,.copy:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.chead{display:flex;gap:14px;align-items:flex-start;padding:18px 18px 8px}
+.num{font-family:var(--display);font-size:52px;line-height:.8;color:var(--rose-ink);min-width:1.1em}
+.kind{font-size:13px;font-weight:700;color:var(--muted)}
+.title{font-family:var(--display);font-size:38px;line-height:1;margin:2px 0 0}
+.cbody{padding:0 18px 18px;display:flex;flex-direction:column;gap:14px}
+.idea{margin:0;font-size:17px;max-width:68ch}
+.why{background:var(--violet-soft);border-radius:6px;padding:10px 14px;margin:0;font-size:15px}
+.why b{color:var(--violet)}
+/* storyboard */
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;-webkit-overflow-scrolling:touch}
+.frame{flex:0 0 172px;scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
+.phone{position:relative;width:172px;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#111;border:4px solid #1b1b1b;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phone .cap{position:absolute;left:6px;right:6px;display:flex;flex-direction:column;align-items:center;gap:1px;text-align:center;direction:rtl}
+.cap .r{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 3px 10px rgba(0,0,0,.6);line-height:1.1}
+.cap .s{font:800 10px var(--body)}
+.cap .m{font:800 12.5px var(--body)}
+.cap .l{font:800 16px var(--body)}
+.cap .xl{font:700 22px var(--serif)}
+.cap .xxl{font:700 28px var(--serif)}
+.cap .m em,.cap .l em,.cap .s em{font-style:normal;background:var(--brand);border-radius:4px;padding:0 3px;text-shadow:none}
+.cap .xl em,.cap .xxl em{font-style:normal;color:var(--pink);text-shadow:0 0 10px rgba(187,43,130,.9),0 2px 6px rgba(0,0,0,.6)}
+.cap .slam{font:700 19px var(--serif);background:var(--brand);border-radius:6px;padding:0 6px 2px;margin:2px 0;color:#fff;text-shadow:none}
+.phone .tc{position:absolute;top:6px;inset-inline-start:6px;background:rgba(0,0,0,.55);color:#fff;font:700 11px var(--body);border-radius:4px;padding:0 5px;direction:ltr}
+.phone .nm{position:absolute;bottom:22%;right:8px;left:34px;background:rgba(255,255,255,.93);border-right:4px solid var(--brand);border-radius:8px;padding:3px 7px;font:800 10px var(--body);color:var(--brand);line-height:1.2}
+.phone .nm small{display:block;font:700 8px var(--body);color:#3d2333}
+.tag{align-self:flex-start;font-size:11px;font-weight:700;border-radius:4px;padding:0 7px}
 .tag.pod{background:var(--violet-soft);color:var(--violet)}
 .tag.vo{background:var(--chip);color:var(--rose-ink)}
-.say{margin:0;font-weight:700;border-inline-start:3px solid var(--rose);padding-inline-start:10px}
-.say.pod{border-color:var(--violet)}
-.scr{margin:0;font-size:14px;color:var(--muted)}
-ul{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:4px}
-.verify{background:var(--amber-soft);border-radius:4px;padding:10px 14px}
-.verify .lbl{color:var(--amber)}
-.rows{padding:0}
-.rows li{list-style:none;padding:6px 0;border-bottom:1px solid var(--line)}
+.fsay{margin:0;font-size:13.5px;font-weight:700;line-height:1.35}
+.fsee{margin:0;font-size:12.5px;color:var(--muted);line-height:1.35}
+.hint{font-size:13px;color:var(--muted);margin:-6px 0 0}
+details{border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+.script{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.script li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px}
+.script .t{font-family:var(--display);font-size:22px;color:var(--accent);direction:ltr;text-align:right;line-height:1.2}
+.rec{background:var(--amber-soft);border-radius:6px;padding:10px 14px}
+.rec .lbl{color:var(--amber)}
+.rec ol{margin:0;padding-inline-start:20px}
 .decide{border-top:1px solid var(--line);background:var(--bg);padding:14px 18px;display:flex;flex-direction:column;gap:10px}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
 .dbtn{font:inherit;font-weight:700;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:9px 16px;cursor:pointer;min-height:44px}
-.dbtn:focus-visible,.fbtn:focus-visible,.head:focus-visible,textarea:focus-visible,.copy:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.dbtn.approved[aria-pressed="true"]{background:var(--green-soft);border-color:var(--green-ink);color:var(--green-ink)}
-.dbtn.fix[aria-pressed="true"]{background:var(--amber-soft);border-color:var(--amber);color:var(--amber)}
-.dbtn.rejected[aria-pressed="true"]{background:var(--coral-soft);border-color:var(--coral);color:var(--coral)}
-textarea{font:inherit;width:100%;box-sizing:border-box;min-height:74px;border:1.5px solid var(--line);border-radius:6px;padding:10px 12px;background:var(--surface);color:var(--ink);resize:vertical}
-.saved{font-size:13px;color:var(--muted);min-height:1.3em}
-.summary{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
-.summary pre{margin:0;white-space:pre-wrap;font-family:var(--body);font-size:15px;background:var(--bg);border-radius:4px;padding:12px;max-height:320px;overflow:auto}
-.copy{align-self:flex-start;font:inherit;font-weight:700;background:var(--accent);color:var(--bg);border:0;border-radius:6px;padding:10px 18px;cursor:pointer;min-height:44px}
+.dbtn[aria-pressed="true"].fav{background:var(--green-soft);border-color:var(--green-ink);color:var(--green-ink)}
+.dbtn[aria-pressed="true"].no{background:var(--chip);border-color:var(--muted);color:var(--muted)}
+textarea{font:inherit;width:100%;min-height:70px;border:1.5px solid var(--line);border-radius:6px;padding:10px 12px;background:var(--surface);color:var(--ink);resize:vertical}
+/* current video */
+.cur{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:18px;align-items:start}
+.cur video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;border:4px solid #1b1b1b}
+.cur ul{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:6px}
+@media (max-width:560px){.cur{grid-template-columns:1fr}.cur video{max-width:260px;justify-self:center}}
+.summary{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.summary pre{margin:0;white-space:pre-wrap;font-family:var(--body);font-size:15px;background:var(--bg);border-radius:4px;padding:12px}
+.copy{align-self:flex-start;font:inherit;font-weight:700;background:var(--accent);color:var(--bg);border:0;border-radius:6px;padding:10px 18px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
 .foot{font-size:13px;color:var(--muted);margin:0}
-@media (max-width:520px){.beat{grid-template-columns:54px minmax(0,1fr);gap:8px}.title{font-size:28px}.num{font-size:38px}.head{gap:10px;flex-wrap:wrap}}
-@media (prefers-reduced-motion:no-preference){.card{transition:border-color .2s}}
-.price{background:var(--surface);border:1.5px solid var(--rose);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
-.price .amount{font-family:var(--display);font-size:56px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
-.price small{font-family:var(--body);font-size:16px;color:var(--muted);font-weight:600}
-.idea{font-size:17px;color:var(--ink)}.see{font-size:15px;color:var(--ink)}.price{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 18px}.price .amount{font-size:44px}
-</style>
-<div class="wrap" dir="rtl" lang="he">
+</style></head><body>
+<div class="wrap">
   <header>
-    <h1>בעבותות אהבה · סרטון הצטרפות לקבוצה</h1>
-    <p class="sub">רינת, זה התסריט המעודכן לפי ההערות שלך. אפשר לסמן מאשרת, צריך תיקון או לא מאשרת, ולכתוב הערה. בסוף יש כפתור ששולח לי את התשובות בווטסאפ. יצחק</p>
+    <h1>בעבותות אהבה · לאן הולכים עם הסרטון</h1>
+    <p class="sub">רינת, שמעתי את כל ההודעות שלך. צדקת: הסרטון צריך לתפוס בשנייה הראשונה ולדבר ישר ללב. הורדתי את קטע האלבום, ומצאתי בדרייב עוד פודקאסטים שלך ואת הטריילר, ויש שם רגעים חזקים מאוד. הכנתי לך כאן את הסרטון הקיים עם השיפורים, ועוד שלושה כיוונים חדשים. לכל כיוון יש סטוריבורד שמראה איך הסרטון ייראה כשהוא גמור. יצחק</p>
   </header>
+
+  <section class="q" aria-labelledby="q-h">
+    <h2 id="q-h">השאלה הכי חשובה</h2>
+    <p>לפני הכול: לשנות את הסרטון לגמרי, או להשאיר את מה שיש ולשדרג אותו?</p>
+    <div class="choices" id="dir"></div>
+  </section>
+
   <section class="notice" aria-labelledby="notice-h">
     <p class="lbl" id="notice-h">זכויות שימוש</p>
     <p>התסריטים, הרעיונות והניסוחים בדף הזה נכתבו על ידי יצחק עמית (AMIT), ונשלחים לעיון ולאישור בלבד. הזכויות בהם שמורות ליצחק עמית. מותר להשתמש בהם רק אם ההפקה נעשית איתו. אם לא ממשיכים בעבודה משותפת, אין להשתמש בתסריטים, להעתיק אותם או להפיק לפיהם סרטון, לבד או עם גורם אחר.</p>
   </section>
-  <div class="legend"><span class="tag vo">🎙 קריינות</span> רינת מקריינת <span class="tag pod">🎧 פודקאסט</span> רגע מתוך הפודקאסט "חמצן של אמונה"</div>
-  <div id="videos" style="display:flex;flex-direction:column;gap:14px"></div>
-  <section class="price">
-    <div class="amount">₪950 <small>לפני מע״מ</small></div>
-    <p class="p">סרטון אחד גמור: תסריט, עריכה, כתוביות, מוזיקה ושני סבבי תיקונים.</p>
-  </section>
+
+  <h2 class="sec">1 · הסרטון הקיים, משודרג</h2>
+  <article class="card">
+    <div class="cbody" style="padding-top:18px">
+      <div class="cur">
+        <video src="video/current.mp4" poster="img/current_poster.jpg" controls playsinline preload="none"></video>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <p class="idea">זה הסרטון שראית. אם בוחרים להשאיר אותו, הוא נשאר באותו סיפור, ומקבל את השדרוגים האלה:</p>
+          <ul>
+            <li><b>פתיחה חדשה ותופסת:</b> בשנייה הראשונה את מדברת ישר למצלמה, עם משפט שעוצר את הגלילה (אחד מההוקים של הכיוונים החדשים למטה).</li>
+            <li><b>בלי קטע האלבום</b>, כמו שביקשת.</li>
+            <li><b>קריינות חדשה שלך</b>, בטון חם ואישי יותר.</li>
+            <li><b>קצר יותר: כ־45 שניות</b>, כדי שייכנס שלם בסטטוס.</li>
+            <li><b>שני קישורים בטקסט של הסטטוס:</b> הקבוצה והאתר.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="decide" id="dec-keep"></div>
+  </article>
+
+  <h2 class="sec">2 · שלושה כיוונים חדשים</h2>
+  <p class="hint">גללי ימינה ושמאלה בכל סטוריבורד. כל מסך הוא רגע בסרטון, עם הכתוביות כמו שיופיעו. 🎙 = קריינות שלך, 🎧 = רגע מהפודקאסטים.</p>
+  <div id="opts" style="display:flex;flex-direction:column;gap:18px"></div>
+
   <section class="summary">
-    <p class="p" id="prog"></p>
-    <pre id="sumtxt" hidden></pre>
+    <p class="p" id="prog" style="margin:0"></p>
+    <pre id="sumtxt"></pre>
     <div class="btns">
-      <a class="copy" id="wa" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">שלחי ליצחק בווטסאפ</a>
+      <a class="copy" id="wa" target="_blank" rel="noopener">שלחי ליצחק בווטסאפ</a>
       <button class="dbtn" id="copy" type="button">העתק תשובות</button>
     </div>
   </section>
   <p class="foot">© יצחק עמית (AMIT). כל הזכויות בתסריטים שמורות. לעיון בלבד.</p>
 </div>
 <script>
-const DATA = {videos:[
- {id:"a", num:"א", kind:"קריינות ורגעים מהפודקאסט", title:"משתיים בלילה עד הבוקר", len:"כ־50 שניות",
-  idea:"הסרטון עובר מלילה לבוקר. הוא נפתח באמא שמחכה במטבח החשוך, וממשיך דרך הסיפור של רינת והכלים שלה. בסוף מגיע בוקר: הבת חוזרת הביתה, ויש חיבוק. רינת מספרת בקריינות, ושלושה רגעים קצרים מהפודקאסט נכנסים במקומות הנכונים.",
+// caption rows: [size, text] ; *word* = brand emphasis ; size: s m l xl xxl slam
+const OPTS=[
+ {id:"a",num:"א",title:"\"אני לא מסוגלת\"",kind:"וידוי אמיתי · כ־45 שניות",
+  idea:"פותחים ברגע הכי כן שלך: הסיפור מהפודקאסט, כשאמרת לרב שאת לא מסוגלת לגדל את הילדה. כל אמא שהגיעה לקצה תזהה את עצמה בשנייה הראשונה. משם הסרטון עובר לסיפור שלך, לשיטה, ולקבוצה.",
+  why:"<b>למה זה עובד:</b> אמא שגוללת סטטוסים עוצרת כשמישהי אומרת בקול את מה שהיא מרגישה ומתביישת להגיד. זה הפוך מפרסומת.",
   beats:[
-   {t:"0–5",k:"vo",say:"שתיים בלילה. היא עוד לא חזרה, והטלפון שלה כבוי.",v:"מטבח חשוך. אמא יושבת ליד השולחן, רק אור המסך של הטלפון על הפנים שלה. שעון על הקיר: 02:07.",scr:"02:07"},
-   {t:"5–9",k:"vo",say:"ואת יושבת ושואלת את עצמך: איפה טעיתי?",v:"צילומים קרובים: מסך עם שיחות שלא נענו, ידית הדלת, היד של האמא נוגעת בה ונעצרת.",scr:""},
-   {t:"9–13",k:"pod",say:"הגעתי לזה בעקבות שני ילדים שלי שהתמודדתי.",v:"רינת באולפן, קרוב, מבט רציני.",scr:""},
-   {t:"13–18",k:"vo",say:"אז רק ראיתי את עצמי: את הכעס, את הבושה. לא ראיתי אותם.",v:"ידיים מדפדפות באלבום תמונות ישן של ילדים קטנים.",scr:""},
-   {t:"18–26",k:"vo",say:"אני רינת נרינסקי, מלווה הורים לנוער מתמודד, וגם את הנוער עצמו. ואחרי כל השנים האלה, יש משפט אחד שאני חוזרת עליו כל הזמן:",v:"רינת יושבת מול קבוצת נשים בערב, נשים מקשיבות, ואז חדר הליווי השקט עם שתי הכורסאות.",scr:"רינת נרינסקי · ליווי הורים ונוער מתמודד"},
-   {t:"26–30",k:"pod",say:"התנגדות יוצרת אחיזה.",v:"רינת באולפן, מבט ישר למצלמה.",scr:"התנגדות יוצרת אחיזה"},
-   {t:"30–40",k:"vo",say:"כשמפסיקים להילחם בילד ומתחילים לראות אותו, משהו נפתח. בקבוצת הווטסאפ שלי, כל שבוע אני מעלה כלים וטיפים, ועונה על שאלות שאת מתביישת לשאול בקול. בלי שיפוט, רק חיבוק וכלים.",v:"אור ראשון של בוקר במטבח. אמא מניחה כוס תה ליד הבת, והבת לא מתרחקת. ואז טלפון ביד, קבוצת ווטסאפ פתוחה, הודעות של חיזוק עולות.",scr:"קבוצת הווטסאפ של רינת"},
-   {t:"40–44",k:"pod",say:"את חלק מהמסע של הבת שלך.",v:"רינת באולפן, חיוך קטן.",scr:""},
-   {t:"44–50",k:"vo",say:"בואי להצטרף לקבוצה. הקישור כאן למטה. את לא לבד.",v:"הדלת נפתחת בבוקר, הבת נכנסת, והאמא מחבקת אותה. מעבר למסך הסיום עם הלוגו.",scr:"הצטרפי לקבוצה ← · בעבותות אהבה"}
+   {t:"0–7",k:"pod",img:"a1_rabbi",y:58,cap:[["m","אמרתי לרב:"],["xl","אני לא *מסוגלת*"]],say:"\"הרב, אני מרגישה שאני לא מסוגלת לגדל את הילדה הזאת. ממש לא מסוגלת.\"",see:"פודקאסט, את מקרוב, בלי שום הקדמה."},
+   {t:"7–13",k:"vo",img:"ai_s10",y:60,cap:[["m","את לא אמא רעה."],["xl","את אמא *עייפה*."]],say:"\"אם גם את הרגשת פעם שאת לא מסוגלת, את לא אמא רעה. את אמא עייפה.\"",see:"המטבח בשתיים בלילה."},
+   {t:"13–18",k:"pod",img:"a3_sons",y:60,cap:[["m","שני נערים בבית"],["l","*מאתגרים*"]],say:"\"יש לנו שני נערים בבית... ילדים מאוד מאתגרים.\"",see:"פודקאסט נוסף שלך."},
+   {t:"18–24",k:"vo",img:"tr_52",y:62,cap:[["l","את הכעס,"],["xl","את *הבושה*."]],say:"\"אז רק ראיתי את עצמי: את הכעס, את הבושה. לא ראיתי אותם.\"",see:"שוט קולנועי מהטריילר."},
+   {t:"24–31",k:"pod",img:"b1_tattoo",y:58,cap:[["m","לא רק שאני משלמת,"],["l","באה *להחזיק לך את היד*"]],say:"\"לא רק שאני משלמת לך, אני גם באה איתך להחזיק לך את היד.\"",see:"סיפור הקעקוע, בקצרה."},
+   {t:"31–34",k:"pod",img:"slam",y:44,cap:[["slam","התנגדות"],["slam","יוצרת"],["slam","אחיזה"]],say:"\"התנגדות יוצרת אחיזה.\"",see:"נוחת בגדול, והמוזיקה נפתחת לבוקר."},
+   {t:"34–41",k:"vo",img:"wa",y:62,cap:[["m","בקבוצה שלי, כל שבוע:"],["l","*כלים*, תשובות וחיבוק"]],say:"\"בקבוצת הווטסאפ שלי, כל שבוע: כלים, תשובות לשאלות שמתביישים לשאול, וחיבוק. בלי שיפוט.\"",see:"בוקר במטבח, ואז הקבוצה בטלפון."},
+   {t:"41–45",k:"vo",img:"ai_s60",y:58,cap:[["m","הקישור כאן למטה ↓"],["xl","את לא *לבד*."]],say:"\"הקישור כאן למטה. בואי. את לא לבד.\"",see:"החיבוק בדלת, ומסך סיום עם הלוגו והכפתור."}
+  ]},
+ {id:"b",num:"ב",title:"\"הבת רצתה קעקוע\"",kind:"סיפור עם הפתעה · כ־43 שניות",
+  idea:"פותחים באמצע הסיפור הכי מפתיע שלך: הבת רוצה קעקוע, ובמקום להילחם, האמא אומרת לה \"אני משלמת ובאה להחזיק לך את היד\". כולן רוצות לדעת איך זה נגמר, וזה מראה את השיטה שלך בפעולה.",
+  why:"<b>למה זה עובד:</b> סקרנות. צופה שמתחילה סיפור נשארת עד הסוף. וההפתעה (\"אני לא עושה\") היא ההוכחה הכי חזקה ל\"התנגדות יוצרת אחיזה\".",
+  beats:[
+   {t:"0–5",k:"pod",img:"b1_tattoo",y:56,cap:[["m","הבת רצתה קעקוע."],["l","זה מה ש*האמא* ענתה"]],say:"\"בואי, איפה את רוצה לעשות את הקעקוע? לא רק שאני משלמת לך...\"",see:"נכנסים ישר לסיפור, בלי הקדמה."},
+   {t:"5–9",k:"pod",img:"ai_s51",y:60,cap:[["l","אני גם באה"],["xl","*להחזיק לך את היד*"]],say:"\"...אני גם באה איתך להחזיק לך את היד, כי זה כואב.\"",see:"האמא והבת במטבח, הבת מופתעת."},
+   {t:"9–13",k:"pod",img:"b3_think",y:58,cap:[["m","\"אמא,"],["l","תני לי *רגע לחשוב*\""]],say:"\"אמא, את יודעת מה? תני לי רגע לחשוב.\"",see:"את ממשיכה לספר באולפן."},
+   {t:"13–17",k:"pod",img:"ai_s50",y:56,cap:[["s","עשר דקות אחר כך"],["xl","*אני לא עושה.*"]],say:"\"לא עברו עשר דקות... אני לא עושה.\"",see:"הבת והאמא, רגע של רוך."},
+   {t:"17–20",k:"pod",img:"slam",y:44,cap:[["slam","התנגדות"],["slam","יוצרת"],["slam","אחיזה"]],say:"\"התנגדות יוצרת אחיזה.\"",see:"נוחת בגדול."},
+   {t:"20–28",k:"vo",img:"ev_gesture",y:22,cap:[["m","כשמפסיקים להילחם"],["l","ומתחילים *לראות*"]],say:"\"כשמפסיקים להילחם בילד ומתחילים לראות אותו, משהו נפתח.\"",see:"את מדברת בערב השיח, הטקסט על הווילון מאחורייך."},
+   {t:"28–38",k:"vo",img:"wa",y:62,cap:[["m","את הכלים האלה"],["l","אני נותנת *כל שבוע*"]],say:"\"את הכלים האלה אני נותנת כל שבוע בקבוצת הווטסאפ שלי. בלי שיפוט, רק חיבוק וכלים.\"",see:"הקבוצה בטלפון."},
+   {t:"38–43",k:"vo",img:"end",y:84,cap:[],say:"\"הקישור כאן למטה. בואי, את לא לבד.\"",see:"מסך סיום עם הלוגו והכפתור."}
+  ]},
+ {id:"c",num:"ג",title:"\"קודם כל תבואי את\"",kind:"פנייה ישירה לאמהות · כ־44 שניות",
+  idea:"פותחים במשפט שהפוך ממה שאמא מצפה לשמוע: אמהות מתקשרות לשלוח אלייך את הבת, ואת אומרת \"קודם כל תבואי את\". משם לנשירה הסמויה (\"היא לא עזבה סתם, זו טראומה שלא טופלה\"), לסיפור שלך ולקבוצה.",
+  why:"<b>למה זה עובד:</b> הפתעה ואמת. כל אמא שחשבה \"צריך לתקן את הילד\" נעצרת. זה גם ממצב אותך כמומחית לנשירה סמויה, בלי להגיד את המילה \"מומחית\".",
+  beats:[
+   {t:"0–6",k:"pod",img:"c1_first",y:58,cap:[["m","רוצה לשלוח אותה לטיפול?"],["xl","קודם כל, *את*."]],say:"\"אמהות מתקשרות אליי: אני רוצה לשלוח את הבת שלי אלייך. אני אומרת: קודם כל תבואי את.\"",see:"פודקאסט, את עם המיקרופון האדום."},
+   {t:"6–12",k:"vo",img:"ai_s21",y:22,cap:[["m","בשתיים בלילה,"],["l","*איפה טעיתי?*"]],say:"\"כי בשתיים בלילה, כשהיא לא עונה, את זאת ששואלת: איפה טעיתי?\"",see:"הטלפון עם השיחות שלא נענו."},
+   {t:"12–20",k:"pod",img:"c3_trauma",y:60,cap:[["m","היא לא עזבה סתם."],["l","זו *טראומה* שלא טופלה"]],say:"\"היא לא עזבה את הדת כי יום בהיר היא קמה... זו טראומה שלא טופלה.\"",see:"פודקאסט נוסף, על הנשירה הסמויה."},
+   {t:"20–25",k:"pod",img:"twokids",y:58,nm:true,cap:[["m","הגעתי לזה"],["l","בעקבות *שתי ילדים שלי*"]],say:"\"הגעתי לזה בעקבות שתי ילדים שלי שהתמודדתי.\"",see:"חלון צף: השם שלך ומה שאת עושה."},
+   {t:"25–33",k:"vo",img:"ai_s51",y:60,cap:[["m","כשאמא מתחזקת,"],["xl","הבית *משתנה*"]],say:"\"כשאמא מתחזקת, הבית משתנה. בקבוצה שלי, כל שבוע: כלים, תשובות וחיבוק. בלי שיפוט.\"",see:"בוקר, תה, הבת מרימה מבט."},
+   {t:"33–38",k:"pod",img:"journey",y:58,cap:[["m","את חלק"],["xl","*מהמסע* שלה"]],say:"\"את חלק מהמסע של הבת שלך, של הבן שלך.\"",see:"פודקאסט."},
+   {t:"38–44",k:"vo",img:"ai_s60",y:58,cap:[["m","הקישור כאן למטה ↓"],["xl","את לא *לבד*."]],say:"\"הקישור כאן למטה. בואי, את לא לבד.\"",see:"החיבוק בדלת, ומסך סיום."}
   ]}
-]};
-const LABEL = {pending:'עוד לא סומן', approved:'מאושר', fix:'צריך תיקון', rejected:'לא מאושר'};
-const KEY='rn-client-r3';
-const state = {}; DATA.videos.forEach(v=>state[v.id]={status:'pending', note:''});
-try{ const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s){ DATA.videos.forEach(v=>{ if(s[v.id]&&LABEL[s[v.id].status]) state[v.id]={status:s[v.id].status, note:String(s[v.id].note||'')}; }); } }catch(e){}
-const el=(tag,cls,txt)=>{const e=document.createElement(tag); if(cls)e.className=cls; if(txt!=null)e.textContent=txt; return e;};
-function store(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
-function card(v){
-  const id=v.id, c=el('article','card'); c.id='card-'+id;
-  const h=el('button','head'); h.type='button'; h.setAttribute('aria-expanded','true');
-  h.append(el('div','num',v.num));
-  const ht=el('div','ht'); ht.append(el('div','kind','גרסה '+v.num+' · '+v.kind+' · '+v.len), el('div','title',v.title)); h.append(ht);
-  const pill=el('span','pill'); pill.id='pill-'+id; h.append(pill);
-  h.onclick=()=>{ const cl=c.classList.toggle('closed'); h.setAttribute('aria-expanded',String(!cl)); };
-  const b=el('div','body'); b.append(el('p','p idea',v.idea));
-  const beats=el('div','beats');
-  v.beats.forEach(x=>{ const r=el('div','beat'); r.append(el('div','time',x.t));
-    const bd=el('div','bd');
-    bd.append(el('span','tag '+x.k, x.k==='pod'?'🎧 פודקאסט':'🎙 קריינות'));
-    bd.append(el('p','say'+(x.k==='pod'?' pod':''), x.say));
-    bd.append(el('p','see',x.v));
-    if(x.scr) bd.append(el('p','scr','על המסך: '+x.scr));
-    r.append(bd); beats.append(r); });
-  b.append(beats);
-  const d=el('div','decide'), btns=el('div','btns');
-  const ta=el('textarea'); ta.id='note-'+id; ta.placeholder='הערות לגרסה הזאת'; ta.setAttribute('aria-label','הערה'); ta.value=state[id].note;
-  [['approved','מאשרת'],['fix','צריך תיקון'],['rejected','לא מאשרת']].forEach(([s,t])=>{
-    const bt=el('button','dbtn '+s,t); bt.type='button'; bt.id='btn-'+id+'-'+s;
-    bt.onclick=()=>{ state[id].status = state[id].status===s ? 'pending' : s; store(); paint(id); if(s!=='approved'&&state[id].status===s) ta.focus(); };
-    btns.append(bt); });
-  ta.oninput=()=>{ state[id].note=ta.value; store(); summary(); };
-  d.append(btns,ta); c.append(h,b,d); return c;
+];
+const DIR=[["new","לשנות לגמרי","לבחור אחד מהכיוונים החדשים"],["keep","להשאיר את הקיים","באותו סיפור, עם השדרוגים"],["unsure","עוד לא בטוחה","רוצה לדבר על זה"]];
+const KEY="rn-client-r4";
+const st={dir:"",keep:{s:"",n:""},a:{s:"",n:""},b:{s:"",n:""},c:{s:"",n:""}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s){ if(typeof s.dir==="string") st.dir=s.dir; ["keep","a","b","c"].forEach(k=>{ if(s[k]) st[k]={s:String(s[k].s||""),n:String(s[k].n||"")}; }); }}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const el=(t,c,x)=>{const e=document.createElement(t); if(c)e.className=c; if(x!=null)e.textContent=x; return e;};
+function capRow(size,txt){ const r=el("div","r "+size); txt.split(/(\*[^*]+\*)/).forEach(p=>{ if(!p)return; if(p.startsWith("*")){ r.append(el("em",null,p.slice(1,-1))); } else r.append(document.createTextNode(p)); }); return r; }
+function frame(b){
+  const f=el("div","frame"), ph=el("div","phone");
+  const im=new Image(); im.src="img/"+b.img+".jpg"; im.alt=""; im.loading="lazy"; ph.append(im);
+  if(b.cap.length){ const c=el("div","cap"); c.style.top=b.y+"%"; b.cap.forEach(([s,t])=>c.append(s==="slam"?el("div","r slam",t):capRow(s,t))); ph.append(c); }
+  if(b.nm){ const n=el("div","nm","רינת נרינסקי"); n.append(el("small",null,"ליווי הורים לנוער מתמודד")); ph.append(n); }
+  ph.append(el("div","tc",b.t+"s"));
+  f.append(ph, el("span","tag "+b.k, b.k==="pod"?"🎧 פודקאסט":"🎙 קריינות"), el("p","fsay",b.say), el("p","fsee",b.see));
+  return f;
 }
-function paint(id){
-  const s=state[id].status, pill=document.getElementById('pill-'+id); pill.className='pill '+s; pill.textContent=LABEL[s];
-  ['approved','fix','rejected'].forEach(k=>document.getElementById('btn-'+id+'-'+k).setAttribute('aria-pressed',String(s===k)));
+function decide(id,favLabel){
+  const d=el("div","decide"), btns=el("div","btns");
+  const ta=el("textarea"); ta.placeholder="הערות"; ta.setAttribute("aria-label","הערות"); ta.value=st[id].n;
+  [["fav",favLabel],["no","לא בשבילי"]].forEach(([s,t])=>{ const b=el("button","dbtn "+s,t); b.type="button"; b.dataset.s=s;
+    b.onclick=()=>{ st[id].s = st[id].s===s ? "" : s; save(); paint(); }; btns.append(b); });
+  ta.oninput=()=>{ st[id].n=ta.value; save(); summary(); };
+  d.append(btns,ta); d.dataset.id=id; return d;
+}
+// direction choice
+const D=document.getElementById("dir");
+DIR.forEach(([k,b,s])=>{ const x=el("button","choice"); x.type="button"; x.dataset.k=k; x.append(el("b",null,b), el("span",null,s)); x.onclick=()=>{ st.dir = st.dir===k ? "" : k; save(); paint(); }; D.append(x); });
+document.getElementById("dec-keep").replaceWith(Object.assign(decide("keep","זה מה שאני רוצה"),{id:"dec-keep"}));
+// options
+const O=document.getElementById("opts");
+OPTS.forEach(o=>{
+  const c=el("article","card"); const h=el("div","chead"); h.append(el("div","num",o.num));
+  const ht=el("div"); ht.append(el("div","kind","כיוון "+o.num+" · "+o.kind), el("div","title",o.title)); h.append(ht);
+  const b=el("div","cbody"); b.append(el("p","idea",o.idea)); const w=el("p","why"); w.innerHTML=o.why; b.append(w);
+  const s=el("div","strip"); s.setAttribute("tabindex","0"); s.setAttribute("aria-label","סטוריבורד כיוון "+o.num); o.beats.forEach(x=>s.append(frame(x))); b.append(s);
+  const rec=el("div","rec"); rec.append(el("p","lbl","מה תצטרכי להקליט לכיוון הזה")); const ol=el("ol"); o.beats.filter(x=>x.k==="vo").forEach(x=>ol.append(el("li",null,x.say.replace(/"/g,"")))); rec.append(ol); b.append(rec);
+  const det=el("details"); det.append(el("summary",null,"התסריט המלא")); const ul=el("ul","script");
+  o.beats.forEach(x=>{ const li=el("li"); li.append(el("span","t",x.t)); const d=el("div"); d.append(el("span","tag "+x.k, x.k==="pod"?"🎧":"🎙"), document.createTextNode(" "+x.say+" — "), el("span",null,x.see)); li.append(d); ul.append(li); });
+  det.append(ul); b.append(det);
+  c.append(h,b,decide(o.id,"זה הכיוון שלי")); O.append(c);
+});
+function paint(){
+  document.querySelectorAll(".choice").forEach(x=>x.setAttribute("aria-pressed",String(st.dir===x.dataset.k)));
+  document.querySelectorAll(".decide").forEach(d=>{ const id=d.dataset.id; d.querySelectorAll(".dbtn").forEach(b=>b.setAttribute("aria-pressed",String(st[id].s===b.dataset.s))); });
   summary();
 }
 function summary(){
-  const lines=['בעבותות אהבה – התשובות של רינת:',''];
-  DATA.videos.forEach(v=>{ const s=state[v.id]; lines.push('גרסה '+v.num+' ('+v.title+') — '+LABEL[s.status]+(s.note.trim()?(' — '+s.note.trim()):'')); });
-  const txt=lines.join('\n');
-  document.getElementById('sumtxt').textContent=txt;
-  document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(txt);
-  const done=DATA.videos.filter(v=>state[v.id].status!=='pending').length;
-  document.getElementById('prog').textContent= done ? 'כשסיימת, שלחי לי את התשובה.' : 'אחרי שתסמני, שלחי לי את התשובות.';
+  const L={fav:"✅ אהבתי",no:"✖ לא בשבילי","":"לא סומן"};
+  const lines=["בעבותות אהבה – התשובה של רינת:",""];
+  const d=DIR.find(x=>x[0]===st.dir); lines.push("כיוון כללי: "+(d?d[1]:"לא נבחר"));
+  lines.push("הקיים משודרג: "+L[st.keep.s]+(st.keep.n.trim()?" — "+st.keep.n.trim():""));
+  OPTS.forEach(o=>lines.push("כיוון "+o.num+" "+o.title+": "+L[st[o.id].s]+(st[o.id].n.trim()?" — "+st[o.id].n.trim():"")));
+  const t=lines.join("\n"); document.getElementById("sumtxt").textContent=t;
+  document.getElementById("wa").href="https://wa.me/?text="+encodeURIComponent(t);
+  document.getElementById("prog").textContent = st.dir ? "כשסיימת, שלחי לי את התשובה בכפתור למטה." : "בחרי למעלה: לשנות לגמרי או להשאיר, וסמני את הכיוון שאהבת.";
 }
-const V=document.getElementById('videos'); DATA.videos.forEach(v=>V.append(card(v)));
-DATA.videos.forEach(v=>paint(v.id));
-document.getElementById('copy').onclick=async()=>{
-  const pre=document.getElementById('sumtxt'), btn=document.getElementById('copy');
-  try{ await navigator.clipboard.writeText(pre.textContent); btn.textContent='הועתק'; }
-  catch(e){ pre.hidden=false; const r=document.createRange(); r.selectNodeContents(pre); const s=getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent='סומן. אפשר להעתיק'; }
-  setTimeout(()=>btn.textContent='העתק תשובות',2500);
-};
+paint();
+document.getElementById("copy").onclick=async()=>{ const b=document.getElementById("copy"); try{ await navigator.clipboard.writeText(document.getElementById("sumtxt").textContent); b.textContent="הועתק"; }catch(e){ b.textContent="אפשר לסמן ולהעתיק את הטקסט"; } setTimeout(()=>b.textContent="העתק תשובות",2500); };
 </script>
 </body></html>
